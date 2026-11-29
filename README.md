@@ -16,10 +16,73 @@ Pila verificar si esta vacia y insertar un valor
 
 
 
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 mostrar un la pila y eminiar un dato
 
 <img width="388" height="705" alt="image" src="https://github.com/user-attachments/assets/d34cd557-5ce8-466d-bdcc-adb6ade28b52" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
