@@ -1,3 +1,13 @@
+
+
+
+
+
+
+
+
+
+
 Pila verificar si esta vacia y insertar un valor
 <img width="382" height="483" alt="image" src="https://github.com/user-attachments/assets/e83ac5d1-e6b4-46c5-b548-b4588c77157b" />
 
@@ -16,7 +26,7 @@ Pila verificar si esta vacia y insertar un valor
 
 
 
-}
+
 
 
 
